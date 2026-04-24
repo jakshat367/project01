@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Journey Junction | Travel Explorer</title>
+  <link rel="stylesheet" href="combination.css">
+</head>
+<body>
+  <header class="site-header" id="home">
+    <div class="nav-wrap container">
+      <a class="brand" href="#home">Journey Junction</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">Menu</button>
+      <nav class="site-nav" id="siteNav">
+        <a href="#home" style="color: black;">Home</a>
+        <a href="#destinations" style="color: black;">About</a>
+        <a href="#gallery" style="color: black;">Gallery</a>
+        <a href="services.html" style="color: black;">Services</a>
+        <a href="#contact" style="color: black;">Contact</a>
+        <a href="ticket_booking.html" style="color: black;">Book Ticket</a>
+      </nav>
+    </div>
+
+    <section class="hero container reveal">
+      <p class="kicker">Plan Better. Travel Smarter.</p>
+      <h1>Discover your next unforgettable destination.</h1>
+      <p class="hero-copy">From iconic skylines to coastal escapes, explore curated experiences built for comfort, adventure, and memories.</p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="ticket_booking.html">Start Booking</a>
+        <a class="btn btn-ghost" href="#destinations">Explore Places</a>
+      </div>
+      <div class="stats">
+        <article><strong>100+</strong><span>Destinations</span></article>
+        <article><strong>24/7</strong><span>Travel Support</span></article>
+        <article><strong>4.9/5</strong><span>Traveler Rating</span></article>
+      </div>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container reveal" id="destinations">
+      <div class="section-head">
+        <p class="kicker">Popular Picks</p>
+        <h2>Top destinations this season</h2>
+      </div>
+      <div class="card-grid">
+        <article class="place-card">
+          <div>
+            <h3>Paris</h3>
+            <p>Romantic streets, world-class museums, and the timeless Eiffel skyline.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80" alt="Dubai modern skyline">
+          <div>
+            <h3>Dubai</h3>
+            <p>Luxury, futuristic architecture, and unforgettable desert experiences.</p>
+          </div>
+        </article>
+        <article class="place-card">
+          <img src="https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?auto=format&fit=crop&w=1200&q=80" alt="Goa beach sunset">
+          <div>
+            <h3>Goa</h3>
+            <p>Golden beaches, vibrant nightlife, and a relaxed tropical mood.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="gallery">
+      <div class="container reveal">
+        <div class="section-head">
+          <p class="kicker">Travel Gallery</p>
+          <h2>Moments worth chasing</h2>
+        </div>
+        <div class="gallery-grid">
+          <img src="https://images.unsplash.com/photo-1499856871958-5b9627545d1a?auto=format&fit=crop&w=1000&q=80" alt="Street in Paris">
+          <img src="https://images.unsplash.com/photo-1526495124232-a04e1849168c?auto=format&fit=crop&w=1000&q=80" alt="Dubai city lights">
+          <img src="https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?auto=format&fit=crop&w=1000&q=80" alt="Beach destination">
+          <img src="https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1000&q=80" alt="Mountain landscape">
+          <img src="https://images.unsplash.com/photo-1521295121783-8a321d551ad2?auto=format&fit=crop&w=1000&q=80" alt="City river view">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=1000&q=80" alt="Nature valley">
+        </div>
+      </div>
+    </section>
+
+    <section class="section container reveal" id="contact">
+      <div class="section-head">
+        <p class="kicker">Get In Touch</p>
+        <h2>Plan your trip with us</h2>
+      </div>
+      <div class="contact-layout">
+        <form id="contactForm" class="contact-form">
+          <label for="name">Name</label>
+          <input id="name" type="text" placeholder="Enter your name" required>
+
+          <label for="email">Email</label>
+          <input id="email" type="email" placeholder="Enter your email" required>
+
+          <label for="city">Preferred City</label>
+          <select id="city" name="city" required>
+            <option value="">Select a city</option>
+            <option value="Paris">Paris</option>
+            <option value="Dubai">Dubai</option>
+            <option value="Goa">Goa</option>
+            <option value="London">London</option>
+          </select>
+
+          <label for="message">Message</label>
+          <textarea id="message" rows="5" placeholder="Write your message" required></textarea>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p id="formStatus" class="form-status" aria-live="polite"></p>
+        </form>
+
+        <aside class="contact-card">
+          <h3>Why travelers choose us</h3>
+          <ul>
+            <li>Personalized destination planning</li>
+            <li>Transparent pricing and support</li>
+            <li>End-to-end booking assistance</li>
+          </ul>
+          <a class="btn btn-ghost" href="ticket_booking.html">Open Ticket Booking</a>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; <span id="year"></span> Travel Explorer | Designed by Akshat Jain</p>
+  </footer>
+
+  <script src="second.js"></script>
+</body>
+</html>
